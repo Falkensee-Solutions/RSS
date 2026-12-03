@@ -26,5 +26,11 @@
       "logo": "https://scontent-fra5-1.cdninstagram.com/v/t51.2885-19/432287281_780504896827077_969331918149067010_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=GDEuxBnF7h513cUCAAIhuWo_wnMNbkULAAAB0j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=cKKndb6mxFEQ7kNvwESJGzG&_nc_oc=AdqAPOwK_SH3zQWjLrupgURGBDkG1nEvF7ROdeXrSh2aFMj3GC1WwdOJu_DsH1pYSm-0_4Yfe-33gh7ZUGXxZyDq&_nc_zt=24&_nc_ht=scontent-fra5-1.cdninstagram.com&_nc_ss=7b7a8&_nc_ct=RQosPBUCFQIAAAA&oh=00_AQXVdGaaxVa45Db8Bnqjz-2ldfnsbc4ABaY7FpZeeVLUBA&oe=6B175714"
     }
   ],
-  "funders": []
+  "funders": [
+    {
+      "name": "Senatsverwaltung für Kultur und Gesellschaftlichen Zusammenhalt",
+      "url": "",
+      "logo": "/images/partner/senat-berlin.png"
+    }
+  ]
 }
