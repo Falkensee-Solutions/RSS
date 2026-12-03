@@ -1,24 +1,30 @@
 {
-  "title": "Leder Werkstatt",
+  "title": "Blaucraft - Leder Werkstatt",
   "slug": "leder-werkstatt",
   "published": false,
-  "startDate": "2026-12-06T12:00:00+01:00",
-  "endDate": "2026-12-06T13:30:00+01:00",
+  "startDate": "2026-12-13T12:00:00+01:00",
+  "endDate": "2026-12-13T13:30:00+01:00",
   "duration": "90 minuten",
   "location": "Berlin",
-  "address": "",
+  "address": "Anton-Wilhelm-Amo-Straße 34 10117",
   "mapUrl": "",
   "plusCode": "",
   "summary": "",
-  "participation": "",
-  "body": "",
-  "registrationUrl": "",
+  "participation": "Das Angebot richtet sich ausschließlich an Mädchen und junge Frauen im Alter von 14 bis 18 Jahren.",
+  "body": "**Blaucraft - LederWerkstatt** \n\nAm 13. Dezember 2026 erwartet euch im Rahmen von _Raum. Stille. Stimme._ ein besonderer kreativer Workshop in Zusammenarbeit mit Blaucraft.\n\nGemeinsam tauchen wir in die Welt der Lederverarbeitung ein. Unter der Anleitung unserer Workshop-Leiterin habt ihr die Möglichkeit, das Material kennenzulernen, verschiedene Techniken auszuprobieren und selbst kreativ zu werden.\n\nWas genau dabei entsteht? Das bleibt eine kleine Überraschung! \n\nDer Workshop bietet jungen Frauen zwischen 14 und 18 Jahren einen geschützten Raum, um Neues auszuprobieren, eigene Ideen zu entdecken und gemeinsam kreativ zu sein.\n\n**Termin:** 13. Dezember 2026\n**Uhrzeit:** 12:00–13:30 Uhr\n**Ort:** Forum Dialog e.V., Anton-Wilhelm-Amo-Straße 34, 10117 Berlin\n\nEine vorherige Anmeldung ist erforderlich.\n\nWir freuen uns auf euch und einen kreativen Nachmittag!",
+  "registrationUrl": "https://forms.gle/Tw1a5N8mTcUxvCDD8",
   "registrationLabel": "Jetzt anmelden",
   "registrationNote": "Kostenlos · begrenzte Plätze",
-  "eventImage": "/uploads/Deri El İşi Düzeni ve Aksesuarları (1).png",
+  "eventImage": "/uploads/Helene Nathan Bibliothek.png",
   "flyerImage": "",
-  "flyer": "",
+  "flyer": "/uploads/Blaucraft.png",
   "gallery": [],
-  "partners": [],
+  "partners": [
+    {
+      "name": "Blaucraft",
+      "url": "",
+      "logo": "https://scontent-fra5-1.cdninstagram.com/v/t51.2885-19/432287281_780504896827077_969331918149067010_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=GDEuxBnF7h513cUCAAIhuWo_wnMNbkULAAAB0j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=cKKndb6mxFEQ7kNvwESJGzG&_nc_oc=AdqAPOwK_SH3zQWjLrupgURGBDkG1nEvF7ROdeXrSh2aFMj3GC1WwdOJu_DsH1pYSm-0_4Yfe-33gh7ZUGXxZyDq&_nc_zt=24&_nc_ht=scontent-fra5-1.cdninstagram.com&_nc_ss=7b7a8&_nc_ct=RQosPBUCFQIAAAA&oh=00_AQXVdGaaxVa45Db8Bnqjz-2ldfnsbc4ABaY7FpZeeVLUBA&oe=6B175714"
+    }
+  ],
   "funders": []
 }
