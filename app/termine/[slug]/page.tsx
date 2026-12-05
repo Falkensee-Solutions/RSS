@@ -77,6 +77,7 @@ export default async function EventDetailPage({ params }: { params: { slug: stri
   const event = await getEventBySlug(params.slug);
   if (!event) notFound();
 
+  const registrationUrl = event.registrationUrl?.trim();
   const media = event.gallery || [];
   const body = eventBodyToMarkdown(event.body);
   const time = formatEventTimeRange(event);
@@ -121,8 +122,8 @@ export default async function EventDetailPage({ params }: { params: { slug: stri
                   </section>
                 )}
 
-                {event.registrationUrl && (
-                  <a href={event.registrationUrl.trim()} target="_blank" rel="noreferrer" className="btn-primary mt-6 w-full">
+                {registrationUrl && (
+                  <a href={registrationUrl} target="_blank" rel="noreferrer" className="btn-primary mt-6 w-full">
                     {event.registrationLabel || "Jetzt anmelden"} <ExternalLink size={17} aria-hidden />
                   </a>
                 )}
